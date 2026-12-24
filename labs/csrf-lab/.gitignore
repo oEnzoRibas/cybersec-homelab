@@ -1,0 +1,5 @@
+*node_modules
+
+# TLS certificates and private keys
+certs/*-key.pem
+certs/*.key
