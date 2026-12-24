@@ -1,0 +1,25 @@
+{
+  "name": "csrf-lab",
+  "version": "1.0.0",
+  "description": "",
+  "private": "true",
+  "main": "index.js",
+  "scripts": {
+    "dev:bank": "nodemon src/bank/server.js",
+    "dev:attacker": "nodemon src/attacker/server.js",
+    "dev:secure_bank": "nodemon src/secure_bank/server.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "express": "^5.3.0",
+    "express-session": "^1.19.0",
+    "helmet": "^9.0.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.11"
+  }
+}

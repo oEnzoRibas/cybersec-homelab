@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>💻 CSRF LAB - Attacker Page</title>
+</head>
+<body>
+    <h2>Attack 1 — Vulnerable endpoint</h2>
+
+    <form
+        method="POST"
+        action="https://bank.test:3000/transfer/vulnerable"
+    >
+        <input type="hidden" name="recipient" value="brenda">
+        <input type="hidden" name="amount" value="1020">
+
+        <button type="submit">
+            Execute vulnerable attack
+        </button>
+    </form>
+
+    <hr>
+
+    <h2>Attack 2 — Protected endpoint</h2>
+
+    <form
+        method="POST"
+        action="https://bank.test:3000/transfer/protected"
+    >
+        <input type="hidden" name="recipient" value="brenda">
+        <input type="hidden" name="amount" value="1010">
+
+        <button type="submit">
+            Execute protected attack
+        </button>
+    </form>
+</body>
+</html>
